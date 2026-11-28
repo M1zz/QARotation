@@ -11,7 +11,8 @@
    "title": "크래시 없이 실행된다",
    "outcome": "fail",
    "note": "entitlements 를 넣어 서명한 Debug 빌드를 새로 깔아 켜면 매번 바로 죽는다(4번 재현, CoolTimeApp.swift:25 fatalError). 콘솔: CloudKit integration requires that all attributes be optional, or have a default value set … CooldownItem: breakCount, category, cooldownDuration, createdAt, emoji, id, isActive, name, totalUseCount, usageHistory. CoolTime.entitlements 에 피드백용 iCloud.com.Ysoup.FeedbackHub CloudKit 컨테이너가 들어가(커밋 f62a10c, 2026-07-23) SwiftData 의 기본 ModelConfiguration(cloudKitDatabase 기본값 .automatic)이 앱 기록 저장소까지 CloudKit 으로 열려다 실패한다. ModelConfiguration 에 cloudKitDatabase: .none 을 주면 될 것으로 보인다. 실기기 배포 빌드에서도 같은지 확인이 필요하다. 서명 없이 빌드한 앱은 다시 켜기 10번 넘게 죽지 않았다.",
-   "screenshot": null
+   "screenshot": null,
+   "fixed": "쿨타임 d0da610 · 모델 속성마다 기본값, 저장소를 못 열어도 죽지 않음 (1.0.6 에 들어감)"
   },
   {
    "title": "핵심 흐름을 끝까지 마칠 수 있다",
