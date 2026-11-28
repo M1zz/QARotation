@@ -41,7 +41,8 @@
    "title": "가장 큰 글자 크기에서도 안 깨진다",
    "outcome": "fail",
    "note": "가장 큰 글자(AX5)에서 캘린더 날짜가 10일부터 전부 …으로 잘려 날짜를 읽을 수 없다. CalendarView.swift 의 DayCell 이 칸 높이를 40pt(cellHeight)로 고정한 채 날짜를 .body 글꼴로 그려 글자만 커진다. 현황은 연차 숫자(8일 4일 8일)는 보이지만 휴가 페이스 카드의 올해 진행·연차 사용 글이 한 글자씩 세로로 꺾이고, 설정의 무료 버전 줄은 업그레이드 단추와 설명 글이 겹친다.",
-   "screenshot": "claude-qa-goldweek-05-ax5-calendar"
+   "screenshot": "claude-qa-goldweek-05-ax5-calendar",
+   "fixed": "8f264b2 · 달력 날짜는 한 줄로 칸에 맞춰 줄이고, 휴가 페이스 범례는 큰 글자에서 위아래로 (설정 무료 줄은 이미 단추 없는 한 줄로 바뀌어 있었다)"
   },
   {
    "title": "작은 화면(SE)에서 레이아웃이 맞다",
@@ -65,7 +66,8 @@
    "title": "지원 종료 API 경고가 보이지 않는다",
    "outcome": "fail",
    "note": "앱·위젯(widgetExtension) 빌드에서 Swift 컴파일 경고 2개가 모두 지원 종료 경고다. ProManager.swift:30, ProManager.swift:50 의 Bundle.main.appStoreReceiptURL(iOS 18.0 지원 종료, AppTransaction 으로 바꾸라는 안내).",
-   "screenshot": null
+   "screenshot": null,
+   "fixed": "이미 고쳐짐 · ff1bf1f 에서 appStoreReceiptURL 을 AppTransaction 환경 판별로 바꿨고 지금 빌드 경고 0개"
   },
   {
    "title": "스크린샷과 설명이 지금 앱과 맞다",
