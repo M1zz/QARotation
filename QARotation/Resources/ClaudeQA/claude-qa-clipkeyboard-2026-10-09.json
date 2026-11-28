@@ -41,7 +41,8 @@
    "title": "가장 큰 글자 크기에서도 안 깨진다",
    "outcome": "fail",
    "note": "가장 큰 글자(AX5)에서 목록 맨 위 '아직 다른 앱에서는 못 써요' 켜기 띠가 무너진다. 왼쪽 키보드 아이콘과 오른쪽 켜기 버튼이 가로로 자리를 지키느라 가운데 글이 두세 글자 폭으로 눌려 한 줄에 한 낱말씩 세로로 늘어서고, 띠 하나가 첫 화면을 통째로 차지해 카드가 한 장도 안 보인다(KeyboardSetupRequiredBanner.swift 의 HStack). 키보드 무대 위 같은 띠도 같다. 설정 탭은 글이 커져도 줄바꿈되어 읽힌다.",
-   "screenshot": "claude-qa-clipkeyboard-v2-04-ax5-keyboard-band"
+   "screenshot": "claude-qa-clipkeyboard-v2-04-ax5-keyboard-band",
+   "fixed": "39067ab1 · 접근성 글자 크기에서 키보드 켜기 띠(목록 · 무대)를 위아래로 쌓는다"
   },
   {
    "title": "작은 화면(SE)에서 레이아웃이 맞다",
@@ -83,7 +84,8 @@
    "title": "튜토리얼에서 단축어·템플릿·스택을 눌러 써 본다",
    "outcome": "fail",
    "note": "XCUITest 하네스(레포 밖)로 실제로 눌러 봤다. 빛나는 키를 차례로 눌러 단축어(example@email.com), 템플릿, 스택 두 값(홍길동 → 010-0000-0000)까지 다 들어간다. 그런데 템플릿 장에서 들어가는 문장이 '고객님님, 문의 주셔서 감사합니다.' 로 '님'이 두 번 붙는다. 샘플 템플릿이 '{이름}님, ...' 인데 빈칸에 미리 넣어 둔 값이 '고객님/대표님/선생님'이다(ClipKeyboardApp.swift 1033줄 값과 1102줄 템플릿). 처음 보는 사람이 보는 첫 템플릿이라 눈에 띈다.",
-   "screenshot": "claude-qa-clipkeyboard-v2-01-tutorial-template-double-honorific"
+   "screenshot": "claude-qa-clipkeyboard-v2-01-tutorial-template-double-honorific",
+   "fixed": "39067ab1 · 첫 템플릿 본문을 '{이름}, 문의 주셔서…' 로 바꿔 '고객님님' 이 안 나온다"
   },
   {
    "title": "튜토리얼 끝에 연습 단축어를 치울지 한 번 묻는다",
@@ -101,7 +103,8 @@
    "title": "설정에서 튜토리얼을 처음부터 다시 볼 수 있다",
    "outcome": "fail",
    "note": "XCUITest 하네스(레포 밖)로 실제로 눌러 봤다. 설정 ▸ 사용법과 문의 ▸ 튜토리얼 다시 하기 ▸ 다시 하기를 눌러도 아무것도 다시 흐르지 않는다. 그 화면에 그대로 있고, 키보드 탭으로 가도, 앱을 껐다 켜도 환영 화면과 빛나는 키가 없다(화면이 둘이에요 띠만 다시 뜸). 저장값은 firstShortcut.done.v1=false, startedFresh=true 로 초기화돼 있다. SnippetsTab.swift 의 onboardingStep 이 stateAllows: userState.isVisible(.tutorialStage) 로 '이미 쓰고 있는 사람'(7번 사용)을 걸러 .done 을 돌려서, TutorialFlow.restartAll() 이 지운 표식이 소용없다.",
-   "screenshot": "claude-qa-clipkeyboard-v2-06-tutorial-restart-nothing"
+   "screenshot": "claude-qa-clipkeyboard-v2-06-tutorial-restart-nothing",
+   "fixed": "39067ab1 · 다시 하기를 누르면 tutorialRequested 표식으로 상태 모델 판정을 넘어 처음부터 연다"
   },
   {
    "title": "설정 가이드대로 키보드와 전체 접근을 켤 수 있다",
@@ -197,7 +200,8 @@
    "title": "검색은 대소문자를 가리지 않고 보안 내용은 찾지 않는다",
    "outcome": "fail",
    "note": "XCUITest 하네스(레포 밖)로 실제로 눌러 봤다. 검색 탭에서 WORK 를 치면 소문자 내용(work test value)의 단축어가 나오고, 보안 단축어의 내용(SECRET...)으로는 걸리지 않는다. 그런데 보안 단축어를 제목으로 찾으면 결과 줄 둘째 줄에 암호문 'smenc1:C6V2gGO0T9...' 이 그대로 보인다. ClipKeyboardApp.swift 의 MemoSearchView.searchRow 가 보안 메모에도 MemoPreviewFormatter.preview(memo.value) 를 그린다. 또 iOS 27 에서는 검색 탭을 눌러도 검색 칸이 안 보이고 목록을 아래로 당겨야 나타난다.",
-   "screenshot": "claude-qa-clipkeyboard-v2-03-search-shows-ciphertext"
+   "screenshot": "claude-qa-clipkeyboard-v2-03-search-shows-ciphertext",
+   "fixed": "39067ab1 · MemoPreviewFormatter 가 보안 단축어의 내용(암호문)을 미리보기에 내지 않는다"
   },
   {
    "title": "작성 중 닫았다 다시 열면 초안이 돌아온다",
@@ -281,7 +285,8 @@
    "title": "키보드 화면에서 보던 카테고리에 새 단축어가 들어간다",
    "outcome": "fail",
    "note": "XCUITest 하네스(레포 밖)로 실제로 눌러 봤다. 앱의 키보드 무대에서 아래 키보드를 업무 페이지로 넘기고(App Group 의 keyboardCurrentCategoryKey.v1 = 업무 확인) 오른쪽 위 + 를 누르니 카테고리 칸이 기본으로 섰고, 그대로 저장한 업무테스트가 업무가 아니라 기본 페이지에 들어갔다. 두 번 되풀이해 같았다. 같은 때 목록의 업무 페이지에서 + 로 열면 업무로 선다. InAppKeyboardStage.swift 의 categoryForNewSnippet/currentKeyboardCategory 길이 MemoAdd 에 업무를 넘기지 못하고 있다.",
-   "screenshot": "claude-qa-clipkeyboard-v2-02-stage-plus-goes-to-default"
+   "screenshot": "claude-qa-clipkeyboard-v2-02-stage-plus-goes-to-default",
+   "fixed": "39067ab1 · 무대의 + 시트를 sheet(item:) 로 바꿔 누른 순간의 카테고리를 그대로 MemoAdd 에 넘긴다"
   },
   {
    "title": "직접 만든 카테고리 페이지는 그 색으로 옅게 물든다",
@@ -611,7 +616,8 @@
    "title": "Face ID를 못 쓰면 PIN으로 열 수 있다",
    "outcome": "fail",
    "note": "XCUITest 하네스(레포 밖)로 실제로 눌러 봤다. 보안카드를 탭해 Face ID 불일치를 세 번 보내니 iOS 창에 'Face ID를 다시 시도' 와 취소만 있었고, 취소하니 앱이 '인증 실패 / 보안 단축어에 접근하려면 생체 인증이 필요합니다'에 확인 하나만 띄웠다. 번호 입력으로 넘어가는 길이 없다. ClipKeyboardListViewModel.swift 의 authenticateWithBiometrics 가 .deviceOwnerAuthenticationWithBiometrics 만 쓴다. 잠금 PIN 은 키보드용으로만 있다(무대 띠 '잠금 번호를 아직 안 만드셨어요').",
-   "screenshot": "claude-qa-clipkeyboard-v2-05-faceid-fail-no-pin"
+   "screenshot": "claude-qa-clipkeyboard-v2-05-faceid-fail-no-pin",
+   "fixed": "39067ab1 · 보안 단축어 인증을 .deviceOwnerAuthentication 으로 바꿔 기기 암호로 열 수 있다"
   },
   {
    "title": "잠근 단축어 카드에 자물쇠가 늘 보인다",
