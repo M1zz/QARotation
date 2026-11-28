@@ -41,7 +41,8 @@
    "title": "가장 큰 글자 크기에서도 안 깨진다",
    "outcome": "fail",
    "note": "가장 큰 글자(AX5)에서 첫 화면 출발역 카드의 노선 배지 GTX-A 가 GT… 로 잘리고, 도착 카드 설명이 역을 탭하면 경로가… 로 잘린다. 언어 전환 힌트 말풍선이 커지며 도착 카드 제목(어디로 가시나요?)을 통째로 덮는다(닫기 X 는 있다). 배지는 SubwayNavigatorView.swift:1659 근처 Text(lineBadgeText) 에 .subheadline 폰트와 고정 minWidth 만 있고 줄임 대책이 없다.",
-   "screenshot": "claude-qa-korea-route-05-ax5"
+   "screenshot": "claude-qa-korea-route-05-ax5",
+   "fixed": "18378f7 · 배지는 자르지 않고 큰 글자에서 역 이름 위에 줄지어 넘김, 역 이름 줄 제한 없앰, 카드 묶음 스크롤, 언어 말풍선은 카드 사이 글로 (기기 AX5 확인)"
   },
   {
    "title": "작은 화면(SE)에서 레이아웃이 맞다",
