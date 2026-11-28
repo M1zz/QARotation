@@ -41,7 +41,8 @@
    "title": "가장 큰 글자 크기에서도 안 깨진다",
    "outcome": "fail",
    "note": "가장 큰 글자(AX5)에서 서재 빈 화면의 첫 책 추가하기 버튼이 아래 탭 줄 뒤로 들어가 두 줄 중 아랫줄(추가하기)이 탭 줄에 가려진다. 화면이 스크롤되지 않아 버튼을 온전히 볼 수 없다(LibraryView.swift 빈 상태). 오늘의 문장 탭은 열지 못했다.",
-   "screenshot": "claude-qa-bookmarkshot-03-ax5"
+   "screenshot": "claude-qa-bookmarkshot-03-ax5",
+   "fixed": "616cc0d · 서재 빈 화면이 큰 글자에서 넘치면 스크롤되게 (ViewThatFits)"
   },
   {
    "title": "작은 화면(SE)에서 레이아웃이 맞다",
@@ -479,7 +480,8 @@
    "title": "톱니가 서재 더하기와 문장 하트를 가리지 않는다",
    "outcome": "fail",
    "note": "서재 탭 오른쪽 위에서 톱니가 서재 더하기 버튼을 덮는다. 톱니 동그라미 뒤로 툴바 더하기 버튼의 유리 원이 살짝 비어져 보이고 더하기 기호는 안 보인다. ContentView.swift 가 톱니를 TabView 전체에 .overlay(alignment: .topTrailing) 로 얹어, LibraryView.swift 의 ToolbarItem(placement: .primaryAction) 더하기와 같은 자리에 놓인다. 문장 탭 하트와 책 상세 휴지통도 같은 자리라 같은 문제로 보이지만 열어 보지는 못했다.",
-   "screenshot": "claude-qa-bookmarkshot-02-gear-covers-plus"
+   "screenshot": "claude-qa-bookmarkshot-02-gear-covers-plus",
+   "fixed": "616cc0d · 톱니를 overlay 에서 각 탭 내비게이션 막대 항목으로 옮김"
   },
   {
    "title": "피드백 보내기로 의견을 보낼 수 있다",
