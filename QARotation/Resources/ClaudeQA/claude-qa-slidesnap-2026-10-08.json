@@ -41,7 +41,8 @@
    "title": "가장 큰 글자 크기에서도 안 깨진다",
    "outcome": "fail",
    "note": "가장 큰 글자(AX5)에서 기본 줄 목록은 제목·날짜·장수가 줄바꿈되어 다 보이지만, 그리드 보기로 바꾸면 카드 제목이 UX 리…, 마케팅… 처럼 서너 글자에서 잘리고 날짜도 2026. 9.… 로 잘린다(PresentationListView.swift 415·419행 그리드 카드의 lineLimit(1)). 발표 노트는 AX5 에서 줄바꿈되어 잘리지 않는다.",
-   "screenshot": "claude-qa-slidesnap-04-ax5-grid"
+   "screenshot": "claude-qa-slidesnap-04-ax5-grid",
+   "fixed": "d2fbe0e · 큰 글자에서 그리드를 한 줄 한 카드로, 제목 · 날짜 줄 제한 없앰 (기기 AX5 확인)"
   },
   {
    "title": "작은 화면(SE)에서 레이아웃이 맞다",
