@@ -41,7 +41,8 @@
    "title": "가장 큰 글자 크기에서도 안 깨진다",
    "outcome": "fail",
    "note": "가장 큰 글자(AX5)에서 레슨 이유 확인 단계를 열면 아래 다음 버튼(어긴 화면과 비교하기)은 두 줄로 잘리지 않지만, 맨 위 단계 줄이 깨진다. 지금 단계 알약의 이유 확인이 한 글자씩 세로로 쌓여 화면 1/4을 차지하고, 레슨 제목은 1. 가장 자주 하…로 잘린다. 빨간 배너 글도 버튼 뒤로 잘려 보인다. LessonPlayerView.swift header 의 단계 HStack 이 lineLimit·fixedSize 없이 글자를 줄바꿈하게 둔 탓이다.",
-   "screenshot": "claude-qa-higgym-04-ax5-lesson"
+   "screenshot": "claude-qa-higgym-04-ax5-lesson",
+   "fixed": "c378f85 · 406bf79 · 단계 이름을 알약 밖 아래 줄로, 제목 · 부제 · 다음 단추 글은 줄을 바꿔 끝까지 (기기 AX5 확인)"
   },
   {
    "title": "작은 화면(SE)에서 레이아웃이 맞다",
@@ -125,7 +126,8 @@
    "title": "학습 탭 아래 안내 글이 실제 편수와 맞는다",
    "outcome": "fail",
    "note": "학습 탭 맨 아래 안내 글(CourseHomeView.swift footnote)이 앞의 여덟 편과 뒤의 다섯 편이라고 적혀 있어 8+5=13편인데, 목록 위 편수는 23편이다(Lesson.all 23개, 화면에도 23편). 뒤쪽 편 이름도 다섯 개만 나열한다. README 는 나머지 열다섯 편이라고 적고 있다.",
-   "screenshot": null
+   "screenshot": null,
+   "fixed": "c378f85 · 1–8편 · 9–23편을 Lesson.all 에서 세어 만들고 25개 언어 번역을 고침, 순서 테스트 추가"
   },
   {
    "title": "레슨 5단계를 끝까지 넘길 수 있다",
