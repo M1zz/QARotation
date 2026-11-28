@@ -65,7 +65,8 @@
    "title": "지원 종료 API 경고가 보이지 않는다",
    "outcome": "fail",
    "note": "ClipKeyboard.tap 스킴 빌드의 Swift 경고 50개 중 6개가 지원 종료 API다. onChange(of:perform:)가 macOS 14.0부터 deprecated: MacPasteFlow.swift:233, MacPreferencesView.swift:65, MemoListView.swift:153, MenuBarPopoverView.swift:133, 172, 254. 나머지 44개는 MemoSyncEngine.swift 등의 Swift 6 동시성(main actor) 경고다.",
-   "screenshot": null
+   "screenshot": null,
+   "fixed": "0b936ff · onChange(of:perform:) 7곳을 새 onChange 로 바꿔 지원 종료 경고 0개"
   },
   {
    "title": "스크린샷과 설명이 지금 앱과 맞다",
