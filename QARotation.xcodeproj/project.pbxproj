@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		B88DF022B7BDAE5971A4D90B /* claude-qa-malmun-2026-11-30.json in Resources */ = {isa = PBXBuildFile; fileRef = F7CD8D888610188529907F1D /* claude-qa-malmun-2026-11-30.json */; };
+		F4BDB37FC693DDFECFCEE25F /* claude-qa-malmun-01-first-launch.png in Resources */ = {isa = PBXBuildFile; fileRef = 7BBEECCF3EF783FE054A08FB /* claude-qa-malmun-01-first-launch.png */; };
 		0010A556C4B4981A859F1B6C /* appicon-com.devkoan.firetracker.png in Resources */ = {isa = PBXBuildFile; fileRef = 35EE495007B15E701CB306C5 /* appicon-com.devkoan.firetracker.png */; };
 		0052A11285D09091C73477A7 /* appicon-com.devkoan.externalize.png in Resources */ = {isa = PBXBuildFile; fileRef = F5C0858E49D79F94A4FB244F /* appicon-com.devkoan.externalize.png */; };
 		00A09F28AC667B10CA7491F9 /* VersionHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A3F696A06C266F6D893605E /* VersionHistory.swift */; };
@@ -357,6 +359,8 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		F7CD8D888610188529907F1D /* claude-qa-malmun-2026-11-30.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "claude-qa-malmun-2026-11-30.json"; sourceTree = "<group>"; };
+		7BBEECCF3EF783FE054A08FB /* claude-qa-malmun-01-first-launch.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-malmun-01-first-launch.png"; sourceTree = "<group>"; };
 		00D4B69DFBDADF3910B1391B /* claude-qa-clipkeyboard-05-06.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-clipkeyboard-05-06.png"; sourceTree = "<group>"; };
 		01FF0B2A00EF5A535416431E /* claude-qa-externalize-06-ax5-onboarding.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-externalize-06-ax5-onboarding.png"; sourceTree = "<group>"; };
 		0209704E0DC497BA8DCC7C99 /* appicon-com.leeo.footprintdiary.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "appicon-com.leeo.footprintdiary.png"; sourceTree = "<group>"; };
@@ -1090,6 +1094,8 @@
 				1C655287A375B4779CD2C86F /* claude-qa-wifisnap-04-ax5.png */,
 				B038C388C0817D04DFCB1B36 /* claude-qa-wifisnap-2026-10-08.json */,
 				78D2A6C3C1661F634F533DFE /* claude-qa-yeoul-01-first-launch.png */,
+				F7CD8D888610188529907F1D /* claude-qa-malmun-2026-11-30.json */,
+				7BBEECCF3EF783FE054A08FB /* claude-qa-malmun-01-first-launch.png */,
 				32C326AEC34C18FD4678A04E /* claude-qa-yeoul-02-list.png */,
 				F9414FFB71533FA11733D272 /* claude-qa-yeoul-03-dark.png */,
 				C5A55873D14F38D36F968195 /* claude-qa-yeoul-04-ax5.png */,
@@ -1502,6 +1508,8 @@
 				849BAEB5E48211341E41D290 /* claude-qa-wifisnap-04-ax5.png in Resources */,
 				5447776A1DCBBBE673E142A4 /* claude-qa-wifisnap-2026-10-08.json in Resources */,
 				B1D32436F70B3D3DA24D1510 /* claude-qa-yeoul-01-first-launch.png in Resources */,
+				B88DF022B7BDAE5971A4D90B /* claude-qa-malmun-2026-11-30.json in Resources */,
+				F4BDB37FC693DDFECFCEE25F /* claude-qa-malmun-01-first-launch.png in Resources */,
 				D861DD6F81C2AE496E4966A0 /* claude-qa-yeoul-02-list.png in Resources */,
 				67192C3EC20A72EF4109C57B /* claude-qa-yeoul-03-dark.png in Resources */,
 				E63BFAA04E3F96289DD40D99 /* claude-qa-yeoul-04-ax5.png in Resources */,
