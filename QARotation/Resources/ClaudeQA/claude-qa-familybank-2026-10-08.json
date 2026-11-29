@@ -42,7 +42,7 @@
    "outcome": "fail",
    "note": "가장 큰 글자(AX5)에서 첫 설정 화면 글이 말줄임으로 잘린다. 소개 글이 용돈을 주고, 결제…, 칸 제목이 우리집 화폐 이…로 끊기고 화면이 스크롤되지 않는다(OnboardingView.swift welcomeStep 이 ScrollView 없이 Spacer 로만 세워져 있음). 대시보드와 용돈 관리 화면은 첫 설정을 넘기지 못해 못 봤다.",
    "screenshot": "claude-qa-familybank-03-ax5",
-   "fixed": "이미 고쳐짐 · 320dcf5(10-29) 가 첫 설정 화면을 scrollIfNeeded(넘치면 ScrollView)로 감쌈"
+   "fixed": "이미 고쳐짐 · 320dcf5(10-29) 가 첫 설정 화면을 scrollIfNeeded(넘치면 ScrollView)로 감쌈 · 실기기(iPhone 16 Plus) AX5 에서 첫 설정 화면 소개 글 · 화폐 이름 칸 제목이 말줄임 없이 여러 줄로, 끝까지 내리면 다음 단추까지 보임 확인"
   },
   {
    "title": "작은 화면(SE)에서 레이아웃이 맞다",
