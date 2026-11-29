@@ -65,7 +65,8 @@
    "title": "지원 종료 API 경고가 보이지 않는다",
    "outcome": "fail",
    "note": "BurningParchment·BurningParchmentWidgets 빌드에서 deprecated 경고 17개. BedtimeManager.swift:658 request(attributes:contentState:pushType:), :677 update(using:), :687 end(using:dismissalPolicy:)(iOS 16.2 지원 종료), onChange(of:perform:)(iOS 17 지원 종료)가 ContentView.swift:146·162·168·176, BurningParchmentView.swift:74, PaywallView.swift:36, ReflectionUrnView.swift:1956~1963 에 있다. 그 밖에 Combine 미import 경고 10개, 위젯 TupleContent iOS 26 가용성 경고 4개(BedtimeHomeWidget.swift:647, DeadlineWidget.swift:236)로 Swift 경고는 모두 31개다.",
-   "screenshot": null
+   "screenshot": null,
+   "fixed": "이미 고쳐짐 · b89f262(10-15)에서 실시간 현황을 request(attributes:content:pushType:)·update(_:)·end(_:dismissalPolicy:)로, onChange 를 두 인자 형태로 바꿈. 11-29 실기기 빌드(aac9a70) 앱·위젯 Swift 경고 0개(QA 때 deprecated 17개)"
   },
   {
    "title": "스크린샷과 설명이 지금 앱과 맞다",

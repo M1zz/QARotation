@@ -65,7 +65,8 @@
    "title": "지원 종료 API 경고가 보이지 않는다",
    "outcome": "fail",
    "note": "ZinggumDol·ZinggumDolWidget 빌드의 Swift 경고 7개 중 지원 종료 경고 2개: ChatBubble.swift:289 Text 의 + 연산자(iOS 26 에서 지원 종료, 문자열 보간을 쓰라고 함), PasscodeView.swift:59 UIScreen.main(iOS 26 에서 지원 종료). 나머지 5개는 Combine·CoreData import 누락 경고다.",
-   "screenshot": null
+   "screenshot": null,
+   "fixed": "6cc25a7 · ChatBubble 의 Text + 연산자를 Text 문자열 보간으로, PasscodeView 의 UIScreen.main 을 창 장면(UIWindowScene)의 screen 으로 바꿈. iOS 실기기 빌드 지원 종료 경고 2개 → 0개(Combine·CoreData import 경고 5개는 남음), macOS 빌드 성공"
   },
   {
    "title": "스크린샷과 설명이 지금 앱과 맞다",

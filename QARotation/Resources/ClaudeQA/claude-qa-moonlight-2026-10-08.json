@@ -65,7 +65,8 @@
    "title": "지원 종료 API 경고가 보이지 않는다",
    "outcome": "fail",
    "note": "Xcode 27.0 빌드가 실패한다: MoonView.swift:290 의 moonView 프로퍼티(Circle에 그라데이션·overlay 여러 겹)에서 the compiler is unable to type-check this expression in reasonable time 오류가 난다. 부하가 낮을 때와 타입체크 시간 한도를 크게 늘린 빌드(-solver-expression-time-threshold=6000)에서도 1분 안에 같은 오류로 실패해 시간 문제가 아니라 식 복잡도 한도다. 지원 종료 경고는 SubscriptionManager.swift:124 의 legacyIsIntroOffer(iOS 17.2 지원 종료) 1개가 보였다(빌드가 중간에 멈춰 전체 목록은 아님).",
-   "screenshot": null
+   "screenshot": null,
+   "fixed": "이미 고쳐짐 · 3b88deb(11-21 경고 모두 잡기)에서 legacyIsIntroOffer 등을 걷어냄. 11-29 실기기 빌드(1bbfd36) 성공, MoonView 타입체크 오류는 e5912e7 에서 고쳐져 없고 앱 Swift 경고 0개"
   },
   {
    "title": "스크린샷과 설명이 지금 앱과 맞다",

@@ -65,7 +65,8 @@
    "title": "지원 종료 API 경고가 보이지 않는다",
    "outcome": "fail",
    "note": "HandsFreeMetronome 스킴 빌드에서 지원 종료 경고 10개. onChange(of:perform:) — ContentView.swift:152, 157, 167, 168, 201, 1458, PaywallView.swift:56. allowBluetooth — MetronomeEngine.swift:189, VoiceController.swift:105. requestRecordPermission — VoiceController.swift:82. 그 밖에 HandsFreeMetronomeSpec.swift:19 에 Swift 6 격리 경고 2개.",
-   "screenshot": null
+   "screenshot": null,
+   "fixed": "이미 고쳐짐 · c5694d9(빌드 경고 18개 → 0)에서 onChange 두 인자 형태, .allowBluetoothHFP, AVAudioApplication.requestRecordPermission 으로 바꿈. 11-29 실기기 빌드(b7ef23c) 앱 Swift 경고 0개(QA 때 지원 종료 10개)"
   },
   {
    "title": "스크린샷과 설명이 지금 앱과 맞다",

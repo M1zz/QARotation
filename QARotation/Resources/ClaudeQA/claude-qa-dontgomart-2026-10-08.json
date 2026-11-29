@@ -65,7 +65,8 @@
    "title": "지원 종료 API 경고가 보이지 않는다",
    "outcome": "fail",
    "note": "DontGoMart·CalendarWidgetExtension 빌드에서 앱 코드 지원 종료 경고가 ReviewManager.swift:81 에 2개 있다(SKStoreReviewController.requestReview(in:), iOS 18.0 지원 종료, AppStore.requestReview(in:)로 바꾸라는 안내). 그 밖에 ClosedDayCalendarView.swift:207 insert 결과 미사용 경고 1개, 테스트 타깃이 불러오는 SDK 헤더 SKTestTransaction.h 의 경고 1개.",
-   "screenshot": null
+   "screenshot": null,
+   "fixed": "e5d48d9 · ReviewManager 의 SKStoreReviewController.requestReview(in:) 를 AppStore.requestReview(in:) 로(@MainActor) 바꿈. 실기기 빌드 지원 종료 경고 2개 → 0개"
   },
   {
    "title": "스크린샷과 설명이 지금 앱과 맞다",

@@ -65,7 +65,8 @@
    "title": "지원 종료 API 경고가 보이지 않는다",
    "outcome": "fail",
    "note": "PixelMe 새 빌드에서 Swift 경고 13개 중 deprecated 4개. ReviewManager.swift:83 SKStoreReviewController.requestReview(in:)(iOS 18, AppStore.requestReview 로), PixelatedPhotoView.swift:2628 과 PaywallView.swift:66 onChange(of:perform:)(iOS 17). 나머지는 안 쓰는 변수와 Swift 6 동시성 경고(ExportManager.swift:299, FreeUsageManager.swift:157)다.",
-   "screenshot": null
+   "screenshot": null,
+   "fixed": "23ac780 · ReviewManager 의 SKStoreReviewController.requestReview(in:) 를 AppStore.requestReview(in:) 로(@MainActor), PixelatedPhotoView 의 onChange(of:perform:) 를 두 인자 형태로 바꿈(PaywallView 는 이미 두 인자). 실기기 빌드 지원 종료 경고 3개 → 0개"
   },
   {
    "title": "스크린샷과 설명이 지금 앱과 맞다",

@@ -65,7 +65,8 @@
    "title": "지원 종료 API 경고가 보이지 않는다",
    "outcome": "fail",
    "note": "RotoscopeiPad 새 빌드에서 deprecated 경고 8개(전체 Swift 경고도 8개). VideoSource.swift:22 tracks(withMediaType:), :25 nominalFrameRate 2개, :27 duration, :31 naturalSize, :32 preferredTransform(모두 iOS 16 지원 종료, load(.x) 로 바꾸라는 경고), RotoProject.swift:137 requestRecordPermission(iOS 17), ContentView.swift:51 onChange(of:perform:)(iOS 17).",
-   "screenshot": null
+   "screenshot": null,
+   "fixed": "이미 고쳐짐 · 98dd870(11-08 경고 0)에서 VideoSource 를 loadTracks·load(.nominalFrameRate, .naturalSize, .preferredTransform)·load(.duration) 로, 녹음 권한을 AVAudioApplication.requestRecordPermission 으로, onChange 를 두 인자 형태로 바꿈. 11-29 실기기 빌드(dbdfd26) 앱 Swift 경고 0개(QA 때 8개)"
   },
   {
    "title": "스크린샷과 설명이 지금 앱과 맞다",

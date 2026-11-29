@@ -65,7 +65,8 @@
    "title": "지원 종료 API 경고가 보이지 않는다",
    "outcome": "fail",
    "note": "앱 스킴 빌드에서 Swift 경고 2개 모두 지원 종료 API다. TimerView.swift:1598, 1599의 onChange(of:perform:)가 macOS 14.0부터 deprecated다. WidgetExtension 스킴은 경고 0개.",
-   "screenshot": null
+   "screenshot": null,
+   "fixed": "0c937f6 · TimerView 의 onChange(of:perform:) 4곳(QA 때 2곳 + 그 뒤 생긴 2곳)을 두 인자·인자 없는 형태로 바꿈. macOS 빌드 지원 종료 경고 4개 → 0개"
   },
   {
    "title": "스크린샷과 설명이 지금 앱과 맞다",

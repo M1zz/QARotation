@@ -65,7 +65,8 @@
    "title": "지원 종료 API 경고가 보이지 않는다",
    "outcome": "fail",
    "note": "FamilyCourt 빌드에서 Swift 경고 5개 중 지원 종료 경고 3개: FilingView.swift:104, :105, TrialView.swift:217 의 onChange(of:perform:)(iOS 17 에서 지원 종료). 나머지 2개는 TrialView.swift:134 의 Combine import 누락 경고다.",
-   "screenshot": null
+   "screenshot": null,
+   "fixed": "abf95be · FilingView 2곳·TrialView 1곳의 onChange(of:perform:) 를 인자 없는 onChange 로 바꿈. 실기기 빌드 지원 종료 경고 3개 → 0개(Combine import 경고 2개는 남음)"
   },
   {
    "title": "스크린샷과 설명이 지금 앱과 맞다",
