@@ -41,7 +41,8 @@
    "title": "가장 큰 글자 크기에서도 안 깨진다",
    "outcome": "fail",
    "note": "가장 큰 글자(AX5)에서 첫 화면 와이파이 추가 카드의 촬영·앨범 버튼 글자가 한 글자씩 세로로 쪼개져(촬/영, 앨/범) 두 줄로 선다. 제목 와이파이 추가와 부제도 네 줄로 늘어난다. ContentView.swift scanCard 의 HStack 에 두 버튼을 maxWidth .infinity 로 나란히 두고 큰 글자에서 세로로 바꾸지 않아서다. 저장된 네트워크 목록은 펼치지 못해 못 봤다.",
-   "screenshot": "claude-qa-wifisnap-04-ax5"
+   "screenshot": "claude-qa-wifisnap-04-ax5",
+   "fixed": "67ed528 · ContentView scanCard 촬영·앨범 단추와 저장된 네트워크 헤더(지도 단추)를 큰 글자에서 위아래로 쌓는다 · iPhone 16 Plus 실기기 AX5·기본 크기로 찍어 한 글자씩 꺾임·잘림 없음 확인"
   },
   {
    "title": "작은 화면(SE)에서 레이아웃이 맞다",

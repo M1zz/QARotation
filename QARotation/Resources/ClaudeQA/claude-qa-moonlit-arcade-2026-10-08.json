@@ -65,7 +65,8 @@
    "title": "지원 종료 API 경고가 보이지 않는다",
    "outcome": "fail",
    "note": "MoonlitOrder 빌드에서 Swift 컴파일 경고 2개가 모두 지원 종료 경고다. onChange(of:perform:) — MoonlitOrderApp.swift:90, SketchViews.swift:393.",
-   "screenshot": null
+   "screenshot": null,
+   "fixed": "c222626 · MoonlitOrderApp(2곳)·SketchViews 의 onChange(of:perform:) 를 두 인자 꼴로 · 빌드에서 지원 종료 경고 0개"
   },
   {
    "title": "스크린샷과 설명이 지금 앱과 맞다",
@@ -83,7 +84,8 @@
    "title": "홈 부제의 게임 수가 카드 수와 맞다",
    "outcome": "fail",
    "note": "홈 부제가 가까운 친구들과 즐기는 파티게임 3종인데 아래 게임 카드는 넷(달빛 결사, 라이어 게임, 달 없는 밤, 달빛 화실)이다. HomeView.swift 52줄의 문구가 3종으로 남아 있다.",
-   "screenshot": "claude-qa-moonlit-arcade-01-home-subtitle"
+   "screenshot": "claude-qa-moonlit-arcade-01-home-subtitle",
+   "fixed": "이미 고쳐짐 · de4e09f 에서 HomeView 부제가 \"파티게임 4종\"(카드 4개), LOCALES 25개 언어 번역 모두 4"
   },
   {
    "title": "게임 4종 카드가 각각 게임 메뉴를 연다",

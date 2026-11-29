@@ -65,7 +65,8 @@
    "title": "지원 종료 API 경고가 보이지 않는다",
    "outcome": "fail",
    "note": "SunlightTracker 와 widgetExtension 새 빌드에서 Swift 경고 2개가 모두 deprecated 다. NearbyActivityManager.swift:265, :297 의 isSupported 가 iOS 16 에서 지원 종료됐다는 경고(NearbyInteraction 의 NISession.isSupported, deviceCapabilities 로 바꿔야 함).",
-   "screenshot": null
+   "screenshot": null,
+   "fixed": "이미 고쳐짐 · 0047143 에서 NISession.isSupported → deviceCapabilities.supportsPreciseDistanceMeasurement, 지금 iOS·워치 빌드 경고 0개"
   },
   {
    "title": "스크린샷과 설명이 지금 앱과 맞다",
@@ -83,7 +84,8 @@
    "title": "처음 열면 에너지 100%에 모은 햇빛 0%다",
    "outcome": "fail",
    "note": "새로 깔고 카메라·위치를 허용해 켜니 모은 햇빛 0%, 오늘의 햇빛 0 / 30분은 맞지만 해바라기 에너지가 100%가 아니라 99%로 나온다. 다시 켜도 99%다. DashboardView.swift:448 이 Int(currentEnergy) 로 소수를 잘라 쓰는데, SunlightManager.updateSunflowerHealth 가 켜자마자 몇 초치 감소를 빼서 100 이 99.99… 가 되기 때문으로 보인다.",
-   "screenshot": "claude-qa-sunflower-02-home"
+   "screenshot": "claude-qa-sunflower-02-home",
+   "fixed": "de1d4e0 · 홈 게이지는 0047143 부터 반올림(첫 실행 배터리도 0% 시작으로 바뀜), 남은 페이월·워치·컴플리케이션·실시간 현황 숫자도 Int 버림 → 반올림 · iOS·워치 빌드 통과"
   },
   {
    "title": "앱을 열면 바로 햇빛 찾는 중이 된다",

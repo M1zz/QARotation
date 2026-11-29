@@ -41,7 +41,8 @@
    "title": "가장 큰 글자 크기에서도 안 깨진다",
    "outcome": "fail",
    "note": "가장 큰 글자(AX5)에서 오선 화면 위쪽 원형 버튼의 아이콘이 48pt 동그라미 밖으로 커져 서로 겹치고, 붙여넣기 아이콘은 화면 위로 잘린다. ContentView.swift circleButton 이 아이콘을 .font(.title3)(다이내믹 타입을 따름)로 그리면서 틀은 .frame(width: 48, height: 48)로 고정해서다. 설정 팔레트·받아쓰기·붙여넣기 화면은 누를 수단이 없어 못 봤다.",
-   "screenshot": "claude-qa-staffsinger-03-ax5"
+   "screenshot": "claude-qa-staffsinger-03-ax5",
+   "fixed": "d1428de · ContentView 위쪽 동그란 단추·재생·메트로놈 아이콘을 xxxLarge 에서 멈추고 큰 보기(길게 누르기)를 단다 · iPhone 16 Plus 실기기 AX5 로 찍어 아이콘이 모두 48pt 동그라미 안에 들어오고 잘림 없음 확인"
   },
   {
    "title": "작은 화면(SE)에서 레이아웃이 맞다",
@@ -65,7 +66,8 @@
    "title": "지원 종료 API 경고가 보이지 않는다",
    "outcome": "fail",
    "note": "StaffSinger 빌드의 Swift 경고 2개가 모두 지원 종료 경고다: ReferenceFeature.swift:220, :254 의 AVCaptureConnection.videoOrientation(iOS 17 에서 지원 종료, videoRotationAngle 을 쓰라고 함).",
-   "screenshot": null
+   "screenshot": null,
+   "fixed": "이미 고쳐짐 · 6407432 에서 videoOrientation → videoRotationAngle, 지금 기기 빌드 경고 0개"
   },
   {
    "title": "스크린샷과 설명이 지금 앱과 맞다",
