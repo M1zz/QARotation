@@ -406,7 +406,8 @@
    "title": "이메일·전화·주민번호가 맞는 종류로 분류된다",
    "outcome": "fail",
    "note": "이메일·전화는 ClipboardClassificationServiceTests(testClassify_SimpleEmail, testClassify_PhoneKR_Hyphen 등)로 통과. 주민번호는 지금 소스에도 감지하는 곳이 없다(ClipKeyboard/Service 에 주민번호 패턴 없음, 지난 결과지와 같음). 일부러 뺀 것이면 항목 문구를 바꾸면 된다.",
-   "screenshot": null
+   "screenshot": null,
+   "fixed": "주민번호 분류는 앱에서 일부러 뺀 기능이라 체크 항목 문구를 \"이메일·전화가 맞는 종류로 분류된다\" 로 고침 (AppChecklistCatalog)"
   },
   {
    "title": "클립보드 항목을 단축어로 저장할 수 있다",
