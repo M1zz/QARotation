@@ -7,8 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		B88DF022B7BDAE5971A4D90B /* claude-qa-malmun-2026-11-30.json in Resources */ = {isa = PBXBuildFile; fileRef = F7CD8D888610188529907F1D /* claude-qa-malmun-2026-11-30.json */; };
-		F4BDB37FC693DDFECFCEE25F /* claude-qa-malmun-01-first-launch.png in Resources */ = {isa = PBXBuildFile; fileRef = 7BBEECCF3EF783FE054A08FB /* claude-qa-malmun-01-first-launch.png */; };
 		0010A556C4B4981A859F1B6C /* appicon-com.devkoan.firetracker.png in Resources */ = {isa = PBXBuildFile; fileRef = 35EE495007B15E701CB306C5 /* appicon-com.devkoan.firetracker.png */; };
 		0052A11285D09091C73477A7 /* appicon-com.devkoan.externalize.png in Resources */ = {isa = PBXBuildFile; fileRef = F5C0858E49D79F94A4FB244F /* appicon-com.devkoan.externalize.png */; };
 		00A09F28AC667B10CA7491F9 /* VersionHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A3F696A06C266F6D893605E /* VersionHistory.swift */; };
@@ -101,6 +99,7 @@
 		4E80CA9CACC1390B31077C22 /* claude-qa-familycourt-03-dark.png in Resources */ = {isa = PBXBuildFile; fileRef = 7A73E5C1807A598480A78260 /* claude-qa-familycourt-03-dark.png */; };
 		4E96EC60D701463565549BF2 /* claude-qa-routinecamera-03-feed.png in Resources */ = {isa = PBXBuildFile; fileRef = 7AEC948A82EB86BF913B3495 /* claude-qa-routinecamera-03-feed.png */; };
 		4F0C068BCCEB9E25DEF2A352 /* claude-qa-sunflower-01-camera-permission.png in Resources */ = {isa = PBXBuildFile; fileRef = D4DF49B43A08C8CE43730EA5 /* claude-qa-sunflower-01-camera-permission.png */; };
+		4F6894F2D30737541DC80DCA /* QAFocusSyncTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD4F0C926071E01B65C3DC50 /* QAFocusSyncTests.swift */; };
 		500D6FC1A5A58385A5EA5891 /* claude-qa-clipkeyboard-01-first-launch.png in Resources */ = {isa = PBXBuildFile; fileRef = C0852C774B38044008C64DC5 /* claude-qa-clipkeyboard-01-first-launch.png */; };
 		500F1DBB19E02EE617B77E25 /* claude-qa-restaurantmap-03-notification.png in Resources */ = {isa = PBXBuildFile; fileRef = 52EF951E35596056267FBEB8 /* claude-qa-restaurantmap-03-notification.png */; };
 		5049FE4E5FA27B302E05C947 /* appicon-com.burningparchment.app.png in Resources */ = {isa = PBXBuildFile; fileRef = AAE1A780135E3E63A916E505 /* appicon-com.burningparchment.app.png */; };
@@ -268,6 +267,7 @@
 		C75AD7CC901CAE13139403B0 /* appicon-com.leeo.rotoscopeipad.png in Resources */ = {isa = PBXBuildFile; fileRef = 8430DDBE767F81E0E8DDCC12 /* appicon-com.leeo.rotoscopeipad.png */; };
 		C7D8EBE13EB899B5E87BE97D /* claude-qa-toki-04-session-running.png in Resources */ = {isa = PBXBuildFile; fileRef = E052229B1368C336DCA5FAEE /* claude-qa-toki-04-session-running.png */; };
 		C8F76F19E8482E589B5FC6B1 /* SessionRecorderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82B480C0AFF5A583EFD3FC35 /* SessionRecorderTests.swift */; };
+		C9ED285ECD9E994D918B5E1E /* QAFocusSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3795B035D5D46DC891EDC2CD /* QAFocusSync.swift */; };
 		CB66EC040EB843295005AB7C /* claude-qa-yeoul-05-home.png in Resources */ = {isa = PBXBuildFile; fileRef = CCB92EF989F8ECFDE9102C59 /* claude-qa-yeoul-05-home.png */; };
 		CC6C5B5B4722F9373C48F7A7 /* claude-qa-restaurantmap-02-always.png in Resources */ = {isa = PBXBuildFile; fileRef = 1D125EDA778C6E56596DDAE5 /* claude-qa-restaurantmap-02-always.png */; };
 		CC8510BA5E8263463EDC7DC5 /* claude-qa-calendarsnap-2026-10-08.json in Resources */ = {isa = PBXBuildFile; fileRef = 85AEE3DA3F3773DCD3EC9DE7 /* claude-qa-calendarsnap-2026-10-08.json */; };
@@ -281,6 +281,7 @@
 		CFB5BDDD726A1FD660D09AAF /* SessionDraftStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0340B485D686C126CCB88303 /* SessionDraftStore.swift */; };
 		D013219FC29A0970F2AC2ACF /* claude-qa-familybank-2026-10-08.json in Resources */ = {isa = PBXBuildFile; fileRef = 671CECE11D1C09143EF50DE8 /* claude-qa-familybank-2026-10-08.json */; };
 		D169F3711A53957C003D3F8C /* SkipStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 981E2F60D733AF4587EAF8F6 /* SkipStore.swift */; };
+		D1D4C15DBD59DA459D36BA62 /* claude-qa-malmun-01-first-launch.png in Resources */ = {isa = PBXBuildFile; fileRef = 153583C1F47BCEF4281E9D38 /* claude-qa-malmun-01-first-launch.png */; };
 		D212539999DCFE8AF67E623E /* claude-qa-clipkeyboard-v2-06-tutorial-restart-nothing.png in Resources */ = {isa = PBXBuildFile; fileRef = 59A584A830C36C5B5E78D1FB /* claude-qa-clipkeyboard-v2-06-tutorial-restart-nothing.png */; };
 		D3CDA8C3AA37EFAB9BB0E821 /* appicon-com.ysoup.rapportmap.png in Resources */ = {isa = PBXBuildFile; fileRef = 52EC376D9D343436124C6B29 /* appicon-com.ysoup.rapportmap.png */; };
 		D603E33BC57A6AA897EC701A /* claude-qa-slidesnap-03-search.png in Resources */ = {isa = PBXBuildFile; fileRef = D91837A2A42280F25D8DA1E7 /* claude-qa-slidesnap-03-search.png */; };
@@ -309,6 +310,7 @@
 		EE23CACF89049D6F5F3D90D5 /* claude-qa-higgym-06-resume-card.png in Resources */ = {isa = PBXBuildFile; fileRef = DBBD596BACAFD891DEB21173 /* claude-qa-higgym-06-resume-card.png */; };
 		EE28020DF30CE855FC62690A /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D261538F46586DBAA9DEA6A /* Persistence.swift */; };
 		EF2F681DB6AD6E6730BE3694 /* claude-qa-toki-2026-10-08.json in Resources */ = {isa = PBXBuildFile; fileRef = 7467C28C0E5974FEA9313F2D /* claude-qa-toki-2026-10-08.json */; };
+		EFAC15E6C912D7957B0E78B6 /* claude-qa-malmun-2026-11-30.json in Resources */ = {isa = PBXBuildFile; fileRef = 09E19CBFF3515C1C2DA06DF0 /* claude-qa-malmun-2026-11-30.json */; };
 		F06614EF135341BFF1485B8B /* appicon-com.lottochecker.app.png in Resources */ = {isa = PBXBuildFile; fileRef = D91FB04E501030FE3819BAC3 /* appicon-com.lottochecker.app.png */; };
 		F0DC713EE6090A952F6DC5AD /* claude-qa-clipkeyboard-v2-01-tutorial-template-double-honorific.png in Resources */ = {isa = PBXBuildFile; fileRef = B942068BEC1F11A5CF5BC5BE /* claude-qa-clipkeyboard-v2-01-tutorial-template-double-honorific.png */; };
 		F10AA426A2240E34081F6B40 /* claude-qa-thinkflow-2026-10-08.json in Resources */ = {isa = PBXBuildFile; fileRef = 31D1F592EAB2E01C3912952F /* claude-qa-thinkflow-2026-10-08.json */; };
@@ -359,8 +361,6 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		F7CD8D888610188529907F1D /* claude-qa-malmun-2026-11-30.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "claude-qa-malmun-2026-11-30.json"; sourceTree = "<group>"; };
-		7BBEECCF3EF783FE054A08FB /* claude-qa-malmun-01-first-launch.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-malmun-01-first-launch.png"; sourceTree = "<group>"; };
 		00D4B69DFBDADF3910B1391B /* claude-qa-clipkeyboard-05-06.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-clipkeyboard-05-06.png"; sourceTree = "<group>"; };
 		01FF0B2A00EF5A535416431E /* claude-qa-externalize-06-ax5-onboarding.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-externalize-06-ax5-onboarding.png"; sourceTree = "<group>"; };
 		0209704E0DC497BA8DCC7C99 /* appicon-com.leeo.footprintdiary.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "appicon-com.leeo.footprintdiary.png"; sourceTree = "<group>"; };
@@ -375,6 +375,7 @@
 		06FE5D800C1B8A3ADD8971DD /* claude-qa-higgym-04-ax5-lesson.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-higgym-04-ax5-lesson.png"; sourceTree = "<group>"; };
 		09159B9EB7690ACC9C8CA2F6 /* claude-qa-bookmarkshot-02-gear-covers-plus.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-bookmarkshot-02-gear-covers-plus.png"; sourceTree = "<group>"; };
 		093E26F08B36293DA0CF7EE2 /* claude-qa-footprintdiary-2026-10-08.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "claude-qa-footprintdiary-2026-10-08.json"; sourceTree = "<group>"; };
+		09E19CBFF3515C1C2DA06DF0 /* claude-qa-malmun-2026-11-30.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "claude-qa-malmun-2026-11-30.json"; sourceTree = "<group>"; };
 		0B31A70599EF000C6DF642B7 /* claude-qa-thinkflow-04-ax5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-thinkflow-04-ax5.png"; sourceTree = "<group>"; };
 		0BDC640BF9E10CB20EF9B5CF /* claude-qa-moonlight-2026-10-08.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "claude-qa-moonlight-2026-10-08.json"; sourceTree = "<group>"; };
 		0EB1C11F5714F6CDD4A9381F /* claude-qa-externalize-05-ax5-list.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-externalize-05-ax5-list.png"; sourceTree = "<group>"; };
@@ -387,6 +388,7 @@
 		136ED6E55D46390EC897DAAB /* claude-qa-rainbow-desire-01-todo-empty.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-rainbow-desire-01-todo-empty.png"; sourceTree = "<group>"; };
 		1441AF6504D23EF36237F1B9 /* claude-qa-restaurantmap-2026-10-08.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "claude-qa-restaurantmap-2026-10-08.json"; sourceTree = "<group>"; };
 		14C7176A472D1354074A02ED /* claude-qa-staffsinger-02-dark.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-staffsinger-02-dark.png"; sourceTree = "<group>"; };
+		153583C1F47BCEF4281E9D38 /* claude-qa-malmun-01-first-launch.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-malmun-01-first-launch.png"; sourceTree = "<group>"; };
 		15AEE75923917EA098298C03 /* claude-qa-calendarsnap-04-ax5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-calendarsnap-04-ax5.png"; sourceTree = "<group>"; };
 		16E84AB7A0ED2023AC3CD679 /* claude-qa-bookmarkshot-04-dark.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-bookmarkshot-04-dark.png"; sourceTree = "<group>"; };
 		1767E0699AC7BDE065400BC1 /* claude-qa-geusaie-02-ready.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-geusaie-02-ready.png"; sourceTree = "<group>"; };
@@ -423,6 +425,7 @@
 		35EE495007B15E701CB306C5 /* appicon-com.devkoan.firetracker.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "appicon-com.devkoan.firetracker.png"; sourceTree = "<group>"; };
 		365BC4D7FCBF913FCD734CA6 /* appicon-com.leeo.bookmarkshot.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "appicon-com.leeo.bookmarkshot.png"; sourceTree = "<group>"; };
 		3783A8A63BFB1AC1E3AB3341 /* claude-qa-dontgomart-01-first-launch.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-dontgomart-01-first-launch.png"; sourceTree = "<group>"; };
+		3795B035D5D46DC891EDC2CD /* QAFocusSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QAFocusSync.swift; sourceTree = "<group>"; };
 		381C5C799980518FDBA7DF10 /* claude-qa-wifisnap-03-dark.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-wifisnap-03-dark.png"; sourceTree = "<group>"; };
 		38AE30FD6C7E7D7AEBC68B57 /* claude-qa-thinkflow-01-empty.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-thinkflow-01-empty.png"; sourceTree = "<group>"; };
 		38F5B110E69145AA37DB4861 /* ImportController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportController.swift; sourceTree = "<group>"; };
@@ -619,6 +622,7 @@
 		CB680C20B7EF90706D3B6158 /* appicon-com.leeo.reboundjournal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "appicon-com.leeo.reboundjournal.png"; sourceTree = "<group>"; };
 		CBBDB96867551335DAB32882 /* claude-qa-korea-route-04-dark.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-korea-route-04-dark.png"; sourceTree = "<group>"; };
 		CCB92EF989F8ECFDE9102C59 /* claude-qa-yeoul-05-home.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-yeoul-05-home.png"; sourceTree = "<group>"; };
+		CD4F0C926071E01B65C3DC50 /* QAFocusSyncTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QAFocusSyncTests.swift; sourceTree = "<group>"; };
 		CD7231713F7E350F5643CFDF /* claude-qa-stickypresenter-remote-02-dark.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-stickypresenter-remote-02-dark.png"; sourceTree = "<group>"; };
 		CF03EA3A3A6ED29057D1390F /* claude-qa-cooltime-04-dark.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "claude-qa-cooltime-04-dark.png"; sourceTree = "<group>"; };
 		CFBDDB918230DB876293CF94 /* appicon-com.devkoan.indonesiansmalltalk.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "appicon-com.devkoan.indonesiansmalltalk.png"; sourceTree = "<group>"; };
@@ -683,6 +687,7 @@
 				4B66510E33702D11DF604CA2 /* AppChecklistSeederTests.swift */,
 				89143A8E34CB1106D8A974FD /* ClaudeQASeederTests.swift */,
 				A32B736EB4AD40911A7CFD8B /* ImportTests.swift */,
+				CD4F0C926071E01B65C3DC50 /* QAFocusSyncTests.swift */,
 				273AF1D1B76AB1F326D6631C /* RotationTests.swift */,
 				9CDA29B35A32B935166EE93A /* SessionDraftTests.swift */,
 				82B480C0AFF5A583EFD3FC35 /* SessionRecorderTests.swift */,
@@ -994,6 +999,8 @@
 				D833C1A6B5362373FFEC5F37 /* claude-qa-korea-route-06-far.png */,
 				AFFCCF6082437C5F5107F9CD /* claude-qa-korea-route-2026-10-08.json */,
 				818AEA63F4FBD53983FD3EDF /* claude-qa-lectureq-2026-10-08.json */,
+				153583C1F47BCEF4281E9D38 /* claude-qa-malmun-01-first-launch.png */,
+				09E19CBFF3515C1C2DA06DF0 /* claude-qa-malmun-2026-11-30.json */,
 				0BDC640BF9E10CB20EF9B5CF /* claude-qa-moonlight-2026-10-08.json */,
 				9584ADD1E860832592581DFD /* claude-qa-moonlit-arcade-01-home-subtitle.png */,
 				9C41556558EF707CD5356E7F /* claude-qa-moonlit-arcade-02-practice-intro.png */,
@@ -1094,8 +1101,6 @@
 				1C655287A375B4779CD2C86F /* claude-qa-wifisnap-04-ax5.png */,
 				B038C388C0817D04DFCB1B36 /* claude-qa-wifisnap-2026-10-08.json */,
 				78D2A6C3C1661F634F533DFE /* claude-qa-yeoul-01-first-launch.png */,
-				F7CD8D888610188529907F1D /* claude-qa-malmun-2026-11-30.json */,
-				7BBEECCF3EF783FE054A08FB /* claude-qa-malmun-01-first-launch.png */,
 				32C326AEC34C18FD4678A04E /* claude-qa-yeoul-02-list.png */,
 				F9414FFB71533FA11733D272 /* claude-qa-yeoul-03-dark.png */,
 				C5A55873D14F38D36F968195 /* claude-qa-yeoul-04-ax5.png */,
@@ -1119,6 +1124,7 @@
 				EE08DB977009800412878CCE /* ITunesLookupClient.swift */,
 				9093CAAF63FC814645EA5596 /* NotificationScheduler.swift */,
 				BFC742F77A0846264F10E9FD /* PickChangeCoordinator.swift */,
+				3795B035D5D46DC891EDC2CD /* QAFocusSync.swift */,
 				3E04BE6CDFD4B2795C782CD6 /* SessionRecorder.swift */,
 			);
 			path = Services;
@@ -1408,6 +1414,8 @@
 				6061D9CCC52C8476F8262C03 /* claude-qa-korea-route-06-far.png in Resources */,
 				F2DD925871D4E126FC8D431B /* claude-qa-korea-route-2026-10-08.json in Resources */,
 				8AF6D66763D0991D3606E813 /* claude-qa-lectureq-2026-10-08.json in Resources */,
+				D1D4C15DBD59DA459D36BA62 /* claude-qa-malmun-01-first-launch.png in Resources */,
+				EFAC15E6C912D7957B0E78B6 /* claude-qa-malmun-2026-11-30.json in Resources */,
 				B885CF03D0B6210783630269 /* claude-qa-moonlight-2026-10-08.json in Resources */,
 				56E256D3030529628559CD9C /* claude-qa-moonlit-arcade-01-home-subtitle.png in Resources */,
 				833E87A769D31BA44C9D1368 /* claude-qa-moonlit-arcade-02-practice-intro.png in Resources */,
@@ -1508,8 +1516,6 @@
 				849BAEB5E48211341E41D290 /* claude-qa-wifisnap-04-ax5.png in Resources */,
 				5447776A1DCBBBE673E142A4 /* claude-qa-wifisnap-2026-10-08.json in Resources */,
 				B1D32436F70B3D3DA24D1510 /* claude-qa-yeoul-01-first-launch.png in Resources */,
-				B88DF022B7BDAE5971A4D90B /* claude-qa-malmun-2026-11-30.json in Resources */,
-				F4BDB37FC693DDFECFCEE25F /* claude-qa-malmun-01-first-launch.png in Resources */,
 				D861DD6F81C2AE496E4966A0 /* claude-qa-yeoul-02-list.png in Resources */,
 				67192C3EC20A72EF4109C57B /* claude-qa-yeoul-03-dark.png in Resources */,
 				E63BFAA04E3F96289DD40D99 /* claude-qa-yeoul-04-ax5.png in Resources */,
@@ -1545,6 +1551,7 @@
 				9C5527ACB3B80E27856F81CB /* AppChecklistSeederTests.swift in Sources */,
 				CF85F84B30726133B23C9C41 /* ClaudeQASeederTests.swift in Sources */,
 				F272BC790358EDD8CE6F9E3B /* ImportTests.swift in Sources */,
+				4F6894F2D30737541DC80DCA /* QAFocusSyncTests.swift in Sources */,
 				C1935DBF2F7B543DDD309699 /* RotationTests.swift in Sources */,
 				DA2431379252B973A5D994FC /* SessionDraftTests.swift in Sources */,
 				C8F76F19E8482E589B5FC6B1 /* SessionRecorderTests.swift in Sources */,
@@ -1587,6 +1594,7 @@
 				0BC26D1D62453AC667511A6F /* Persistence.swift in Sources */,
 				073E3A32CA7A8316C2A85FD7 /* PickChangeCoordinator.swift in Sources */,
 				477B09F2C33AFF627630FA44 /* PickResolver.swift in Sources */,
+				C9ED285ECD9E994D918B5E1E /* QAFocusSync.swift in Sources */,
 				09A8848DCC7CAB5FB181D97D /* QARotationApp.swift in Sources */,
 				F9C6A2C85A20BA4FE3ED7B2E /* QASessionView.swift in Sources */,
 				6B71F0D27AEC1DD784326A10 /* ReadableColumn.swift in Sources */,

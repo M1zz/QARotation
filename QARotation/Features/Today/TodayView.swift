@@ -139,7 +139,7 @@ struct TodayView: View {
                     }
                     .buttonStyle(.plain)
                     Text("·")
-                    Text("우선순위 \(app.tier.label)")
+                    Text(app.tier == .high && app.focusRank > 0 ? "메인 \(app.focusRank)위" : app.tier.label)
                     if !app.openIssues.isEmpty {
                         Text("·")
                         Label("이슈 \(app.openIssues.count)개", systemImage: "ladybug")

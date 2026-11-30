@@ -25,6 +25,12 @@ struct AppsListView: View {
         }
     }
 
+    /// 잘 나가는 순(1위 먼저). 차례를 모르는 앱은 뒤로.
+    static func byFocus(_ a: TrackedApp, _ b: TrackedApp) -> Bool {
+        let l = a.focusRank == 0 ? Int.max : a.focusRank, r = b.focusRank == 0 ? Int.max : b.focusRank
+        return l == r ? a.name.localizedStandardCompare(b.name) == .orderedAscending : l < r
+    }
+
     private var filtered: [TrackedApp] {
         let query = search.trimmingCharacters(in: .whitespaces)
         guard !query.isEmpty else { return apps }
@@ -54,13 +60,28 @@ struct AppsListView: View {
                     }
                 }
 
+                // 메인 — 결제도 유입도 잘 일어나는 앱, 잘 나가는 순. 계속 본다.
+                let main = ready.filter { $0.tier == .high }.sorted(by: Self.byFocus)
+                let sub = ready.filter { $0.tier != .high }
+                if !main.isEmpty {
+                    Section {
+                        ForEach(main) { app in
+                            NavigationLink(value: app.id) { AppRow(app: app) }
+                                .swipeActions { deleteButton(app) }
+                        }
+                    } header: {
+                        Text("메인 \(main.count)개 · 결제 · 유입 순")
+                    } footer: {
+                        Text("최근 4주 결제와 첫 다운로드가 많은 앱이에요. 맥의 허브가 매일 다시 매기고, 계속 잘 나가면 계속 메인이에요.")
+                    }
+                }
                 Section {
-                    ForEach(ready) { app in
+                    ForEach(sub) { app in
                         NavigationLink(value: app.id) { AppRow(app: app) }
                             .swipeActions { deleteButton(app) }
                     }
                 } header: {
-                    Text(empty.isEmpty ? "로테이션 \(active.count)개" : "로테이션 \(active.count)개 중 체크리스트가 있는 \(ready.count)개")
+                    Text(main.isEmpty ? "로테이션 \(ready.count)개" : "서브 \(sub.count)개 · 오래 안 본 순")
                 }
 
                 if !archived.isEmpty {
@@ -179,7 +200,7 @@ struct AppRow: View {
         var parts: [String] = []
         if !app.currentVersion.isEmpty { parts.append("v\(app.currentVersion)") }
         if !app.platforms.isEmpty { parts.append(app.platforms.map(\.label).joined(separator: ", ")) }
-        if app.tier != .normal { parts.append("우선순위 \(app.tier.label)") }
+        if app.tier == .high, app.focusRank > 0 { parts.append("메인 \(app.focusRank)위") }
         return parts.joined(separator: " · ")
     }
 
@@ -189,7 +210,7 @@ struct AppRow: View {
     private var accessibilityText: String {
         var parts = [app.name, LastQAText.sentence(app.lastQADate)]
         if !app.openIssues.isEmpty { parts.append("열린 이슈 \(app.openIssues.count)개") }
-        if app.tier != .normal { parts.append("우선순위 \(app.tier.label)") }
+        if app.tier == .high, app.focusRank > 0 { parts.append("메인 \(app.focusRank)위") }
         if showsEmptyChecklist { parts.append("체크리스트 없음") }
         return parts.joined(separator: ", ")
     }

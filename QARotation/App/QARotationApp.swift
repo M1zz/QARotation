@@ -6,6 +6,7 @@ struct QARotationApp: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     @State private var router = Router.shared
     @State private var importer = ImportController()
+    @Environment(\.scenePhase) private var scenePhase
     private let container: ModelContainer
 
     init() {
@@ -31,6 +32,11 @@ struct QARotationApp: App {
                 .environment(router)
                 .environment(importer)
                 .onOpenURL { router.open($0, importer: importer, context: container.mainContext) }
+                // 결제 · 유입 순 차례로 메인 · 서브를 맞춘다(몇 시간에 한 번).
+                .onChange(of: scenePhase, initial: true) { _, phase in
+                    guard phase == .active else { return }
+                    Task { await QAFocusSync.syncIfDue(context: container.mainContext) }
+                }
         }
         .modelContainer(container)
     }

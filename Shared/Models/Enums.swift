@@ -1,6 +1,7 @@
 import Foundation
 
 /// 로테이션 우선순위 등급. 점수 = 지난 QA 이후 일수 × 등급 가중치.
+/// 메인 · 서브는 결제 · 유입 순 차례(`QAFocusSync`)가 매일 정한다 — 잘 나가는 앱은 메인, 나머지는 서브.
 enum Tier: String, CaseIterable, Codable, Sendable, Identifiable {
     case high, normal, low
 
@@ -8,9 +9,9 @@ enum Tier: String, CaseIterable, Codable, Sendable, Identifiable {
 
     var label: String {
         switch self {
-        case .high: "높음"
+        case .high: "메인"
         case .normal: "보통"
-        case .low: "낮음"
+        case .low: "서브"
         }
     }
 }

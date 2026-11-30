@@ -23,6 +23,8 @@ final class TrackedApp {
     var createdAt: Date = Date.now
     /// 세션 기록에서 파생되는 값이지만, 정렬과 위젯 조회를 가볍게 하려고 따로 들고 있는다.
     var lastQADate: Date?
+    /// 결제 · 유입 순 차례(1 = 가장 잘 나감). 0 이면 아직 모른다(`QAFocusSync`).
+    var focusRank: Int = 0
 
     @Relationship(deleteRule: .cascade, inverse: \ChecklistItem.app)
     var extraChecklistItems: [ChecklistItem]? = []
