@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T05:52:18+09:00",
+ "generatedAt": "2026-12-12T22:01:36+09:00",
  "windowDays": 28,
  "main": 5,
  "apps": [
@@ -14,12 +14,12 @@
    "group": "main"
   },
   {
-   "bundleID": "com.leeo.ReboundJournal",
+   "bundleID": "com.xa.toki",
    "rank": 3,
    "group": "main"
   },
   {
-   "bundleID": "com.xa.toki",
+   "bundleID": "com.leeo.ReboundJournal",
    "rank": 4,
    "group": "main"
   },
@@ -29,57 +29,57 @@
    "group": "main"
   },
   {
-   "bundleID": "com.ysoup.RoutineCamera",
+   "bundleID": "com.leeo.higgym",
    "rank": 6,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.higgym",
+   "bundleID": "com.Ysoup.LeaveWise",
    "rank": 7,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.HandsFreeMetronome",
+   "bundleID": "com.ysoup.RoutineCamera",
    "rank": 8,
    "group": "sub"
   },
   {
-   "bundleID": "com.Ysoup.LeaveWise",
+   "bundleID": "com.leeo.PixelMe",
    "rank": 9,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.PixelMe",
+   "bundleID": "com.devkoan.StaffSinger",
    "rank": 10,
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.StaffSinger",
+   "bundleID": "com.family.familycourt",
    "rank": 11,
    "group": "sub"
   },
   {
-   "bundleID": "com.family.familycourt",
+   "bundleID": "com.devkoan.IndonesianSmallTalk",
    "rank": 12,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.RotoscopeiPad",
+   "bundleID": "com.kora.leeo",
    "rank": 13,
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.IndonesianSmallTalk",
+   "bundleID": "com.leeo.RotoscopeiPad",
    "rank": 14,
    "group": "sub"
   },
   {
-   "bundleID": "com.kora.leeo",
+   "bundleID": "com.family.FamilyBank",
    "rank": 15,
    "group": "sub"
   },
   {
-   "bundleID": "com.family.FamilyBank",
+   "bundleID": "com.example.ScheduleDensityApp",
    "rank": 16,
    "group": "sub"
   },
@@ -89,7 +89,7 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.StampCamera",
+   "bundleID": "com.leeo.bookmarkshot",
    "rank": 18,
    "group": "sub"
   },
@@ -99,47 +99,47 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.bookmarkshot",
+   "bundleID": "com.leeo.japantransit",
    "rank": 20,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.wifisnap",
+   "bundleID": "com.leeo.HandsFreeMetronome",
    "rank": 21,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.geusaie",
+   "bundleID": "com.leeo.wifisnap",
    "rank": 22,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.thinkflow",
+   "bundleID": "com.devkoan.worryparking",
    "rank": 23,
    "group": "sub"
   },
   {
-   "bundleID": "com.Ysoup.CoolTime",
+   "bundleID": "com.leeo.thinkflow",
    "rank": 24,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.sunflower",
+   "bundleID": "com.Ysoup.CoolTime",
    "rank": 25,
    "group": "sub"
   },
   {
-   "bundleID": "com.example.ScheduleDensityApp",
+   "bundleID": "com.burningparchment.app",
    "rank": 26,
    "group": "sub"
   },
   {
-   "bundleID": "com.burningparchment.app",
+   "bundleID": "com.devkoan.StampCamera",
    "rank": 27,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.SkyDex",
+   "bundleID": "com.leeo.sunflower",
    "rank": 28,
    "group": "sub"
   },
@@ -154,73 +154,98 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.FootprintDiary",
+   "bundleID": "com.lectureq.LectureQ",
    "rank": 31,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.StickyPresenter.Remote",
+   "bundleID": "com.leeo.SkyDex",
    "rank": 32,
    "group": "sub"
   },
   {
-   "bundleID": "com.lectureq.LectureQ",
+   "bundleID": "com.leeo.moa",
    "rank": 33,
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.ScheduleDensityApp",
+   "bundleID": "com.leeo.geusaie",
    "rank": 34,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.DontGoMart",
+   "bundleID": "com.devkoan.PairCompass",
    "rank": 35,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.LullabyRecipe",
+   "bundleID": "com.leeo.BartenderPractice",
    "rank": 36,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.JuniorDevMistakes",
+   "bundleID": "com.leeo.LullabyRecipe",
    "rank": 37,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.TetraTint",
+   "bundleID": "com.leeo.DontGoMart",
    "rank": 38,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.JuJob",
+   "bundleID": "com.leeo.TetraTint",
    "rank": 39,
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.shutterlink",
+   "bundleID": "com.leeo.FootprintDiary",
    "rank": 40,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.moa",
+   "bundleID": "com.leeo.JuniorDevMistakes",
    "rank": 41,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.BartenderPractice",
+   "bundleID": "com.leeo.StickyPresenter.Remote",
    "rank": 42,
    "group": "sub"
   },
   {
-   "bundleID": "com.ysoup.TokenMemo-tap",
+   "bundleID": "com.leeo.TrackpadRemote",
    "rank": 43,
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.FireTracker",
+   "bundleID": "com.leeo.DDayCounter",
    "rank": 44,
+   "group": "sub"
+  },
+  {
+   "bundleID": "com.leeo.JuJob",
+   "rank": 45,
+   "group": "sub"
+  },
+  {
+   "bundleID": "com.devkoan.externalize",
+   "rank": 46,
+   "group": "sub"
+  },
+  {
+   "bundleID": "com.devkoan.shutterlink",
+   "rank": 47,
+   "group": "sub"
+  },
+  {
+   "bundleID": "com.ysoup.TokenMemo-tap",
+   "rank": 48,
+   "group": "sub"
+  },
+  {
+   "bundleID": "com.devkoan.FireTracker",
+   "rank": 49,
    "group": "sub"
   }
  ]
