@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T22:01:36+09:00",
+ "generatedAt": "2026-12-13T22:02:32+09:00",
  "windowDays": 28,
  "main": 5,
  "apps": [
@@ -19,22 +19,22 @@
    "group": "main"
   },
   {
-   "bundleID": "com.leeo.ReboundJournal",
+   "bundleID": "com.Ysoup.TokenMemo",
    "rank": 4,
    "group": "main"
   },
   {
-   "bundleID": "com.Ysoup.TokenMemo",
+   "bundleID": "com.leeo.ReboundJournal",
    "rank": 5,
    "group": "main"
   },
   {
-   "bundleID": "com.leeo.higgym",
+   "bundleID": "com.Ysoup.LeaveWise",
    "rank": 6,
    "group": "sub"
   },
   {
-   "bundleID": "com.Ysoup.LeaveWise",
+   "bundleID": "com.leeo.JuJob",
    "rank": 7,
    "group": "sub"
   },
@@ -64,17 +64,17 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.kora.leeo",
+   "bundleID": "com.leeo.higgym",
    "rank": 13,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.RotoscopeiPad",
+   "bundleID": "com.kora.leeo",
    "rank": 14,
    "group": "sub"
   },
   {
-   "bundleID": "com.family.FamilyBank",
+   "bundleID": "com.leeo.RotoscopeiPad",
    "rank": 15,
    "group": "sub"
   },
@@ -84,27 +84,27 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.example.MoonlitOrder",
+   "bundleID": "com.family.FamilyBank",
    "rank": 17,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.bookmarkshot",
+   "bundleID": "com.example.MoonlitOrder",
    "rank": 18,
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.CalendarSnap",
+   "bundleID": "com.leeo.bookmarkshot",
    "rank": 19,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.japantransit",
+   "bundleID": "com.devkoan.CalendarSnap",
    "rank": 20,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.HandsFreeMetronome",
+   "bundleID": "com.leeo.japantransit",
    "rank": 21,
    "group": "sub"
   },
@@ -114,52 +114,52 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.worryparking",
+   "bundleID": "com.leeo.HandsFreeMetronome",
    "rank": 23,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.thinkflow",
+   "bundleID": "com.Ysoup.CoolTime",
    "rank": 24,
    "group": "sub"
   },
   {
-   "bundleID": "com.Ysoup.CoolTime",
+   "bundleID": "com.devkoan.worryparking",
    "rank": 25,
    "group": "sub"
   },
   {
-   "bundleID": "com.burningparchment.app",
+   "bundleID": "com.leeo.sunflower",
    "rank": 26,
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.StampCamera",
+   "bundleID": "com.burningparchment.app",
    "rank": 27,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.sunflower",
+   "bundleID": "com.leeo.thinkflow",
    "rank": 28,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.StickyPresenter",
+   "bundleID": "com.lectureq.LectureQ",
    "rank": 29,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.yeoul",
+   "bundleID": "com.leeo.StickyPresenter",
    "rank": 30,
    "group": "sub"
   },
   {
-   "bundleID": "com.lectureq.LectureQ",
+   "bundleID": "com.leeo.yeoul",
    "rank": 31,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.SkyDex",
+   "bundleID": "com.devkoan.StampCamera",
    "rank": 32,
    "group": "sub"
   },
@@ -169,7 +169,7 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.geusaie",
+   "bundleID": "com.leeo.SkyDex",
    "rank": 34,
    "group": "sub"
   },
@@ -179,32 +179,32 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.BartenderPractice",
+   "bundleID": "com.leeo.geusaie",
    "rank": 36,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.LullabyRecipe",
+   "bundleID": "com.leeo.BartenderPractice",
    "rank": 37,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.DontGoMart",
+   "bundleID": "com.leeo.LullabyRecipe",
    "rank": 38,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.TetraTint",
+   "bundleID": "com.leeo.DontGoMart",
    "rank": 39,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.FootprintDiary",
+   "bundleID": "com.leeo.TetraTint",
    "rank": 40,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.JuniorDevMistakes",
+   "bundleID": "com.leeo.FootprintDiary",
    "rank": 41,
    "group": "sub"
   },
@@ -219,12 +219,12 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.DDayCounter",
+   "bundleID": "com.leeo.JuniorDevMistakes",
    "rank": 44,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.JuJob",
+   "bundleID": "com.leeo.DDayCounter",
    "rank": 45,
    "group": "sub"
   },
