@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T22:00:07+09:00",
+ "generatedAt": "2026-12-22T22:12:43+09:00",
  "windowDays": 28,
  "main": 5,
  "apps": [
@@ -49,12 +49,12 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.family.familycourt",
+   "bundleID": "com.leeo.japantransit",
    "rank": 10,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.japantransit",
+   "bundleID": "com.family.familycourt",
    "rank": 11,
    "group": "sub"
   },
@@ -99,7 +99,7 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.IndonesianSmallTalk",
+   "bundleID": "com.devkoan.worryparking",
    "rank": 20,
    "group": "sub"
   },
@@ -109,17 +109,17 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.bookmarkshot",
+   "bundleID": "com.leeo.HandsFreeMetronome",
    "rank": 22,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.HandsFreeMetronome",
+   "bundleID": "com.devkoan.IndonesianSmallTalk",
    "rank": 23,
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.worryparking",
+   "bundleID": "com.leeo.bookmarkshot",
    "rank": 24,
    "group": "sub"
   },
@@ -134,12 +134,12 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.lectureq.LectureQ",
+   "bundleID": "com.leeo.moa",
    "rank": 27,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.moa",
+   "bundleID": "com.lectureq.LectureQ",
    "rank": 28,
    "group": "sub"
   },
@@ -199,12 +199,12 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.FootprintDiary",
+   "bundleID": "com.leeo.TetraTint",
    "rank": 40,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.TetraTint",
+   "bundleID": "com.leeo.FootprintDiary",
    "rank": 41,
    "group": "sub"
   },
@@ -219,12 +219,12 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.geusaie",
+   "bundleID": "com.leeo.JuniorDevMistakes",
    "rank": 44,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.JuniorDevMistakes",
+   "bundleID": "com.leeo.geusaie",
    "rank": 45,
    "group": "sub"
   },
