@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T22:00:56+09:00",
+ "generatedAt": "2026-12-25T22:00:18+09:00",
  "windowDays": 28,
  "main": 5,
  "apps": [
@@ -19,82 +19,82 @@
    "group": "main"
   },
   {
-   "bundleID": "com.Ysoup.LeaveWise",
+   "bundleID": "com.Ysoup.TokenMemo",
    "rank": 4,
    "group": "main"
   },
   {
-   "bundleID": "com.Ysoup.TokenMemo",
+   "bundleID": "com.Ysoup.LeaveWise",
    "rank": 5,
    "group": "main"
   },
   {
-   "bundleID": "com.leeo.thinkflow",
+   "bundleID": "com.leeo.japantransit",
    "rank": 6,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.japantransit",
+   "bundleID": "com.devkoan.StaffSinger",
    "rank": 7,
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.StaffSinger",
+   "bundleID": "com.leeo.thinkflow",
    "rank": 8,
    "group": "sub"
   },
   {
-   "bundleID": "com.ysoup.RoutineCamera",
+   "bundleID": "com.family.familycourt",
    "rank": 9,
    "group": "sub"
   },
   {
-   "bundleID": "com.family.familycourt",
+   "bundleID": "com.ysoup.RoutineCamera",
    "rank": 10,
    "group": "sub"
   },
   {
-   "bundleID": "com.burningparchment.app",
+   "bundleID": "com.kora.leeo",
    "rank": 11,
    "group": "sub"
   },
   {
-   "bundleID": "com.kora.leeo",
+   "bundleID": "com.leeo.PixelMe",
    "rank": 12,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.PixelMe",
+   "bundleID": "com.burningparchment.app",
    "rank": 13,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.HandsFreeMetronome",
+   "bundleID": "com.example.ScheduleDensityApp",
    "rank": 14,
    "group": "sub"
   },
   {
-   "bundleID": "com.example.ScheduleDensityApp",
+   "bundleID": "com.leeo.HandsFreeMetronome",
    "rank": 15,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.ReboundJournal",
+   "bundleID": "com.leeo.RotoscopeiPad",
    "rank": 16,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.wifisnap",
+   "bundleID": "com.leeo.ReboundJournal",
    "rank": 17,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.RotoscopeiPad",
+   "bundleID": "com.leeo.wifisnap",
    "rank": 18,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.higgym",
+   "bundleID": "com.leeo.BartenderPractice",
    "rank": 19,
    "group": "sub"
   },
@@ -104,52 +104,52 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.BartenderPractice",
+   "bundleID": "com.leeo.higgym",
    "rank": 21,
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.worryparking",
+   "bundleID": "com.leeo.DDayCounter",
    "rank": 22,
    "group": "sub"
   },
   {
-   "bundleID": "com.family.FamilyBank",
+   "bundleID": "com.devkoan.CalendarSnap",
    "rank": 23,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.DDayCounter",
+   "bundleID": "com.family.FamilyBank",
    "rank": 24,
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.CalendarSnap",
+   "bundleID": "com.devkoan.worryparking",
    "rank": 25,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.StickyPresenter",
+   "bundleID": "com.leeo.TrackpadRemote",
    "rank": 26,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.bookmarkshot",
+   "bundleID": "com.devkoan.shutterlink",
    "rank": 27,
    "group": "sub"
   },
   {
-   "bundleID": "com.Ysoup.CoolTime",
+   "bundleID": "com.leeo.StickyPresenter",
    "rank": 28,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.TrackpadRemote",
+   "bundleID": "com.leeo.bookmarkshot",
    "rank": 29,
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.shutterlink",
+   "bundleID": "com.Ysoup.CoolTime",
    "rank": 30,
    "group": "sub"
   },
@@ -169,12 +169,12 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.example.MoonlitOrder",
+   "bundleID": "com.devkoan.IndonesianSmallTalk",
    "rank": 34,
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.IndonesianSmallTalk",
+   "bundleID": "com.example.MoonlitOrder",
    "rank": 35,
    "group": "sub"
   },
@@ -184,27 +184,27 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.LullabyRecipe",
+   "bundleID": "com.leeo.FindMe",
    "rank": 37,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.jomul",
+   "bundleID": "com.leeo.LullabyRecipe",
    "rank": 38,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.FindMe",
+   "bundleID": "com.leeo.jomul",
    "rank": 39,
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.StampCamera",
+   "bundleID": "com.leeo.SkyDex",
    "rank": 40,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.SkyDex",
+   "bundleID": "com.devkoan.StampCamera",
    "rank": 41,
    "group": "sub"
   },
