@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T22:05:05+09:00",
+ "generatedAt": "2026-12-28T22:04:07+09:00",
  "windowDays": 28,
  "main": 5,
  "apps": [
@@ -9,12 +9,12 @@
    "group": "main"
   },
   {
-   "bundleID": "com.Ysoup.restaurantmap",
+   "bundleID": "com.xa.toki",
    "rank": 2,
    "group": "main"
   },
   {
-   "bundleID": "com.xa.toki",
+   "bundleID": "com.Ysoup.restaurantmap",
    "rank": 3,
    "group": "main"
   },
@@ -49,12 +49,12 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.kora.leeo",
+   "bundleID": "com.leeo.thinkflow",
    "rank": 10,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.thinkflow",
+   "bundleID": "com.kora.leeo",
    "rank": 11,
    "group": "sub"
   },
@@ -64,12 +64,12 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.IndonesianSmallTalk",
+   "bundleID": "com.example.ScheduleDensityApp",
    "rank": 13,
    "group": "sub"
   },
   {
-   "bundleID": "com.example.ScheduleDensityApp",
+   "bundleID": "com.devkoan.IndonesianSmallTalk",
    "rank": 14,
    "group": "sub"
   },
@@ -79,17 +79,17 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.RotoscopeiPad",
+   "bundleID": "com.leeo.wifisnap",
    "rank": 16,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.HandsFreeMetronome",
+   "bundleID": "com.leeo.RotoscopeiPad",
    "rank": 17,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.wifisnap",
+   "bundleID": "com.leeo.HandsFreeMetronome",
    "rank": 18,
    "group": "sub"
   },
@@ -99,22 +99,22 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.moa",
+   "bundleID": "com.leeo.DDayCounter",
    "rank": 20,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.higgym",
+   "bundleID": "com.leeo.moa",
    "rank": 21,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.ReboundJournal",
+   "bundleID": "com.leeo.higgym",
    "rank": 22,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.DDayCounter",
+   "bundleID": "com.leeo.ReboundJournal",
    "rank": 23,
    "group": "sub"
   },
@@ -124,17 +124,17 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.TrackpadRemote",
+   "bundleID": "com.devkoan.worryparking",
    "rank": 25,
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.shutterlink",
+   "bundleID": "com.leeo.TrackpadRemote",
    "rank": 26,
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.worryparking",
+   "bundleID": "com.devkoan.shutterlink",
    "rank": 27,
    "group": "sub"
   },
