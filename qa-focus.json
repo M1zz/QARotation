@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T22:04:07+09:00",
+ "generatedAt": "2026-12-29T22:00:46+09:00",
  "windowDays": 28,
  "main": 5,
  "apps": [
@@ -9,22 +9,22 @@
    "group": "main"
   },
   {
-   "bundleID": "com.xa.toki",
+   "bundleID": "com.leeo.japantransit",
    "rank": 2,
    "group": "main"
   },
   {
-   "bundleID": "com.Ysoup.restaurantmap",
+   "bundleID": "com.Ysoup.TokenMemo",
    "rank": 3,
    "group": "main"
   },
   {
-   "bundleID": "com.Ysoup.TokenMemo",
+   "bundleID": "com.Ysoup.restaurantmap",
    "rank": 4,
    "group": "main"
   },
   {
-   "bundleID": "com.leeo.japantransit",
+   "bundleID": "com.xa.toki",
    "rank": 5,
    "group": "main"
   },
@@ -54,22 +54,22 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.kora.leeo",
+   "bundleID": "com.devkoan.worryparking",
    "rank": 11,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.PixelMe",
+   "bundleID": "com.devkoan.IndonesianSmallTalk",
    "rank": 12,
    "group": "sub"
   },
   {
-   "bundleID": "com.example.ScheduleDensityApp",
+   "bundleID": "com.leeo.PixelMe",
    "rank": 13,
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.IndonesianSmallTalk",
+   "bundleID": "com.kora.leeo",
    "rank": 14,
    "group": "sub"
   },
@@ -79,52 +79,52 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.wifisnap",
+   "bundleID": "com.example.ScheduleDensityApp",
    "rank": 16,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.RotoscopeiPad",
+   "bundleID": "com.leeo.HandsFreeMetronome",
    "rank": 17,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.HandsFreeMetronome",
+   "bundleID": "com.leeo.RotoscopeiPad",
    "rank": 18,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.BartenderPractice",
+   "bundleID": "com.leeo.wifisnap",
    "rank": 19,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.DDayCounter",
+   "bundleID": "com.leeo.BartenderPractice",
    "rank": 20,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.moa",
+   "bundleID": "com.leeo.higgym",
    "rank": 21,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.higgym",
+   "bundleID": "com.leeo.DDayCounter",
    "rank": 22,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.ReboundJournal",
+   "bundleID": "com.leeo.moa",
    "rank": 23,
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.CalendarSnap",
+   "bundleID": "com.leeo.ReboundJournal",
    "rank": 24,
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.worryparking",
+   "bundleID": "com.devkoan.CalendarSnap",
    "rank": 25,
    "group": "sub"
   },
@@ -139,12 +139,12 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.family.FamilyBank",
+   "bundleID": "com.leeo.StickyPresenter",
    "rank": 28,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.StickyPresenter",
+   "bundleID": "com.family.FamilyBank",
    "rank": 29,
    "group": "sub"
   },
@@ -154,7 +154,7 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.bookmarkshot",
+   "bundleID": "com.example.MoonlitOrder",
    "rank": 31,
    "group": "sub"
   },
@@ -169,12 +169,12 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.example.MoonlitOrder",
+   "bundleID": "com.leeo.yeoul",
    "rank": 34,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.yeoul",
+   "bundleID": "com.leeo.bookmarkshot",
    "rank": 35,
    "group": "sub"
   },
@@ -244,23 +244,28 @@
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.StickyPresenter.Remote",
+   "bundleID": "com.leeo.EgingLab",
    "rank": 49,
    "group": "sub"
   },
   {
-   "bundleID": "com.leeo.JuJob",
+   "bundleID": "com.leeo.StickyPresenter.Remote",
    "rank": 50,
    "group": "sub"
   },
   {
-   "bundleID": "com.ysoup.TokenMemo-tap",
+   "bundleID": "com.leeo.JuJob",
    "rank": 51,
    "group": "sub"
   },
   {
-   "bundleID": "com.devkoan.FireTracker",
+   "bundleID": "com.ysoup.TokenMemo-tap",
    "rank": 52,
+   "group": "sub"
+  },
+  {
+   "bundleID": "com.devkoan.FireTracker",
+   "rank": 53,
    "group": "sub"
   }
  ]
